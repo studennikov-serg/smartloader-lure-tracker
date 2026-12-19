@@ -28,11 +28,10 @@ GitHub repositories that pose as ordinary tools and libraries and carry a ZIP ar
 | `last_push` | date of the last push, where known |
 | `reported_to_github` | date of our abuse report; empty if not reported |
 | `status` | `archive online`, `archive gone`, `repository gone` or `unknown` |
-| `status_checked` | date of the status check |
 | `evidence` | `emulated` or `pattern`, see below |
 | `archive_sha256` | SHA-256 of the archive, for `emulated` rows |
 
-`data/summary.csv` is the table above.
+`data/summary.csv` is the table above. `data/history.csv` has the totals for each day. The status is checked and published daily.
 
 ## How sure is each entry
 
