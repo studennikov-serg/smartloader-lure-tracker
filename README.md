@@ -2,8 +2,8 @@
 
 GitHub repositories that pose as ordinary tools and libraries and carry a ZIP archive with **SmartLoader**, a LuaJIT-based malware loader.
 
-**Status on 2026-12-21:** 5644 lure repositories listed. 5642 were reported to GitHub between 2026-12-11 and 2026-12-15.
-**5596 of the 5642 (99.2%) still serve the archive.** In 24 the archive is gone, 22 repositories are no longer available.
+**Status on 2026-12-22:** 5644 lure repositories listed. 5642 were reported to GitHub between 2026-12-11 and 2026-12-15.
+**5590 of the 5642 (99.1%) still serve the archive.** In 25 the archive is gone, 27 repositories are no longer available.
 
 > **Warning.** The repositories listed here contain live malware. Names are given as plain text, not links, on purpose.
 > Do not download or run the archives outside an isolated analysis environment.
@@ -12,9 +12,9 @@ GitHub repositories that pose as ordinary tools and libraries and carry a ZIP ar
 
 | Reported to GitHub | Reported | Archive online | Archive gone | Repository gone | Unknown |
 |---|---|---|---|---|---|
-| 2026-12-11 | 509 | 482 | 24 | 3 | 0 |
-| 2026-12-14 | 3184 | 3167 | 0 | 17 | 0 |
-| 2026-12-15 | 1949 | 1947 | 0 | 2 | 0 |
+| 2026-12-11 | 509 | 480 | 24 | 5 | 0 |
+| 2026-12-14 | 3184 | 3166 | 0 | 18 | 0 |
+| 2026-12-15 | 1949 | 1944 | 1 | 4 | 0 |
 
 ## Data
 
