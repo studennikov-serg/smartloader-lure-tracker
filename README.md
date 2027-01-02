@@ -1,5 +1,7 @@
 # SmartLoader lure tracker
 
+> **No longer updated since 2 January 2027.** This repository is archived and read-only. The data stays here as it was on that day; the words "daily" and "updated" below describe the time before it.
+
 GitHub repositories that pose as ordinary tools and libraries and carry a ZIP archive with **SmartLoader**, a LuaJIT-based malware loader.
 
 **Status on 2027-01-02:** 5644 lure repositories listed. 5642 were reported to GitHub between 2026-12-11 and 2026-12-15.
